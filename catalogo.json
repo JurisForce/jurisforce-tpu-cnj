@@ -1,0 +1,39 @@
+{
+  "gerado_em": "2026-12-11",
+  "orgao": "CNJ",
+  "total_itens": 8844,
+  "tabelas": [
+    {
+      "tabela": "assuntos",
+      "registros": 5650,
+      "jsonl_gz": "dados/assuntos.jsonl.gz",
+      "csv": "csv/assuntos.csv",
+      "bytes_gz": 898815,
+      "bytes_csv": 3610795
+    },
+    {
+      "tabela": "classes",
+      "registros": 849,
+      "jsonl_gz": "dados/classes.jsonl.gz",
+      "csv": "csv/classes.csv",
+      "bytes_gz": 537856,
+      "bytes_csv": 2043531
+    },
+    {
+      "tabela": "documentos",
+      "registros": 1369,
+      "jsonl_gz": "dados/documentos.jsonl.gz",
+      "csv": "csv/documentos.csv",
+      "bytes_gz": 57155,
+      "bytes_csv": 211084
+    },
+    {
+      "tabela": "movimentos",
+      "registros": 976,
+      "jsonl_gz": "dados/movimentos.jsonl.gz",
+      "csv": "csv/movimentos.csv",
+      "bytes_gz": 43817,
+      "bytes_csv": 156638
+    }
+  ]
+}
